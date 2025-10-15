@@ -1,0 +1,14 @@
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\bin\Debug\net8.0\ArrayClass_HomeTask8.exe
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\bin\Debug\net8.0\ArrayClass_HomeTask8.deps.json
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\bin\Debug\net8.0\ArrayClass_HomeTask8.runtimeconfig.json
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\bin\Debug\net8.0\ArrayClass_HomeTask8.dll
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\bin\Debug\net8.0\ArrayClass_HomeTask8.pdb
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\obj\Debug\net8.0\ArrayClass_HomeTask8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\obj\Debug\net8.0\ArrayClass_HomeTask8.AssemblyInfoInputs.cache
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\obj\Debug\net8.0\ArrayClass_HomeTask8.AssemblyInfo.cs
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\obj\Debug\net8.0\ArrayClass_HomeTask8.csproj.CoreCompileInputs.cache
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\obj\Debug\net8.0\ArrayClass_HomeTask8.dll
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\obj\Debug\net8.0\refint\ArrayClass_HomeTask8.dll
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\obj\Debug\net8.0\ArrayClass_HomeTask8.pdb
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\obj\Debug\net8.0\ArrayClass_HomeTask8.genruntimeconfig.cache
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask8\ArrayClass_HomeTask8\ArrayClass_HomeTask8\obj\Debug\net8.0\ref\ArrayClass_HomeTask8.dll
